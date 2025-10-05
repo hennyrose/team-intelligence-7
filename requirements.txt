@@ -1,0 +1,22 @@
+#Core FastAPI Framework
+fastapi
+uvicorn[standard]
+
+#Vector Database Client
+pinecone[grpc]
+
+#NEW: OpenAI client for embeddings
+openai
+
+#Caching Layer
+redis
+
+#Asynchronous Task Queue
+celery
+
+#Environment Variable Management
+python-dotenv
+
+#Notion API Client
+notion-client
+
